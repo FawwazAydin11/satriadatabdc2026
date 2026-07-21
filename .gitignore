@@ -1,0 +1,12 @@
+# Virtual Environment
+.venv/
+
+# Dataset
+data/
+
+# Model
+models/
+
+# Python
+__pycache__/
+*.py[cod]

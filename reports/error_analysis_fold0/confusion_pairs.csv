@@ -1,0 +1,7 @@
+﻿true_class,predicted_class,count
+Organic,Recyclable,122
+Recyclable,Organic,78
+Electronic,Recyclable,9
+Recyclable,Electronic,5
+Electronic,Organic,3
+Organic,Electronic,2

@@ -1,0 +1,8 @@
+﻿relative_path,filename,fold,old_label_id,old_label_name,new_label_id,new_label_name,decision_source
+0_Recyclable\R_4638.jpg,R_4638.jpg,0,0,Recyclable,2,Organic,MANUAL_AUDIT
+0_Recyclable\R_8327.jpg,R_8327.jpg,0,0,Recyclable,2,Organic,MANUAL_AUDIT
+2_Organic\O_1556.jpg,O_1556.jpg,0,2,Organic,0,Recyclable,MANUAL_AUDIT
+2_Organic\O_1639.jpg,O_1639.jpg,0,2,Organic,1,Electronic,MANUAL_AUDIT
+2_Organic\O_1807.jpg,O_1807.jpg,0,2,Organic,0,Recyclable,MANUAL_AUDIT
+2_Organic\O_1864.jpg,O_1864.jpg,0,2,Organic,0,Recyclable,MANUAL_AUDIT
+2_Organic\O_217.jpg,O_217.jpg,0,2,Organic,0,Recyclable,MANUAL_AUDIT
